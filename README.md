@@ -1,4 +1,4 @@
-# TRIGv1.5 Multilingual
+# Multilingual
 
 ## Usage
 
